@@ -6,6 +6,6 @@
 <path d="M22 25H65M22 29H45M22 145H578" stroke="#98743c"/>
 <text x="25" y="66" fill="#f0d395" font-family="Georgia,serif" font-size="23" font-weight="bold">Book-Recommender</text>
 <text x="25" y="96" class="desc">Content Based Recommender</text>
-<text x="25" y="170" class="meta">Code · ★ 0 · Forks 0</text>
-<text x="575" y="170" text-anchor="end" class="meta">2026-12-01</text>
+<text x="25" y="170" class="meta">Python · ★ 0 · Forks 0</text>
+<text x="575" y="170" text-anchor="end" class="meta">2026-12-02</text>
 </svg>
