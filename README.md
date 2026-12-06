@@ -24,8 +24,8 @@
 <!-- REPOS:START -->
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/coutDG/Object-Detection-Projects"><img src="assets/repos/1483557239.svg" width="100%" alt="Object-Detection-Projects — open repository" /></a></td>
 <td width="50%"><a href="https://github.com/coutDG/SCRATCH-DL-MODELS"><img src="assets/repos/1432263180.svg" width="100%" alt="SCRATCH-DL-MODELS — open repository" /></a></td>
+<td width="50%"><a href="https://github.com/coutDG/Object-Detection-Projects"><img src="assets/repos/1483557239.svg" width="100%" alt="Object-Detection-Projects — open repository" /></a></td>
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/coutDG/Book-Recommender"><img src="assets/repos/1479518909.svg" width="100%" alt="Book-Recommender — open repository" /></a></td>
