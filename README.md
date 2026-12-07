@@ -10,12 +10,8 @@
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/coutdg/MLOps-Tutorials"><img src="assets/mlops.png" width="100%" alt="MLOps-Tutorials — featured repository" /></a></td>
-<td width="50%"><a href="https://github.com/coutdg/SCRATCH-DL-MODELS"><img src="assets/scratch-dl.png" width="100%" alt="SCRATCH-DL-MODELS — featured repository" /></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/coutdg/Deep-learning-Campus-X"><img src="assets/campus-x.png" width="100%" alt="Deep-learning-Campus-X — featured repository" /></a></td>
-<td width="50%"><a href="https://github.com/coutdg/Trees-case-study-"><img src="assets/trees.png" width="100%" alt="Trees-case-study- — featured repository" /></a></td>
+<td width="50%"><a href="https://github.com/coutDG/Book-Recommender"><img src="assets/book-recommender-featured.png" width="100%" alt="Book Recommender — Find your next read" /></a></td>
+<td width="50%"><a href="https://github.com/coutDG/Movie-Recommender-Collaborative-Hybrid-Two-Tower-"><img src="assets/movie-recommender-featured.png" width="100%" alt="Movie Recommender — Find your next watch" /></a></td>
 </tr>
 </table>
 
@@ -28,16 +24,13 @@
 <td width="50%"><a href="https://github.com/coutDG/Object-Detection-Projects"><img src="assets/repos/1483557239.svg" width="100%" alt="Object-Detection-Projects — open repository" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/coutDG/Book-Recommender"><img src="assets/repos/1479518909.svg" width="100%" alt="Book-Recommender — open repository" /></a></td>
 <td width="50%"><a href="https://github.com/coutDG/ML-models-from-scratch-"><img src="assets/repos/1395796914.svg" width="100%" alt="ML-models-from-scratch- — open repository" /></a></td>
-</tr>
-<tr>
 <td width="50%"><a href="https://github.com/coutDG/Trees-case-study-"><img src="assets/repos/1423472529.svg" width="100%" alt="Trees-case-study- — open repository" /></a></td>
-<td width="50%"><a href="https://github.com/coutDG/Data-Science-Projects"><img src="assets/repos/1387217431.svg" width="100%" alt="Data-Science-Projects — open repository" /></a></td>
 </tr>
 <tr>
+<td width="50%"><a href="https://github.com/coutDG/Data-Science-Projects"><img src="assets/repos/1387217431.svg" width="100%" alt="Data-Science-Projects — open repository" /></a></td>
 <td width="50%"><a href="https://github.com/coutDG/PDF-Manager"><img src="assets/repos/1357006327.svg" width="100%" alt="PDF-Manager — open repository" /></a></td>
-<td width="50%"></td></tr>
+</tr>
 </table>
 <!-- REPOS:END -->
 

@@ -8,6 +8,7 @@ import urllib.request
 
 ROOT = Path(__file__).resolve().parents[1]
 START, END = '<!-- REPOS:START -->', '<!-- REPOS:END -->'
+FEATURED_REPOS = {'book-recommender', 'movie-recommender-collaborative-hybrid-two-tower-'}
 
 
 def fetch_repos(username):
@@ -19,7 +20,13 @@ def fetch_repos(username):
         url = f'https://api.github.com/users/{username}/repos?type=owner&sort=pushed&direction=desc&per_page=100&page={page}'
         with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=30) as response:
             batch = json.load(response)
-        repos.extend(r for r in batch if not r['private'] and r['name'].lower() != username.lower())
+        repos.extend(
+            repo for repo in batch
+            if repo.get('private') is False
+            and repo.get('visibility') == 'public'
+            and repo['name'].lower() != username.lower()
+            and repo['name'].lower() not in FEATURED_REPOS
+        )
         if len(batch) < 100:
             break
     return sorted(repos, key=lambda r: r.get('pushed_at') or '', reverse=True)
@@ -66,11 +73,11 @@ def update(repos):
     if not repos:
         pieces = ['<p>The fleet is preparing for its next voyage. No public repositories found.</p>']
     readme = ROOT / 'README.md'
-    text = readme.read_text()
+    text = readme.read_text(encoding='utf-8')
     assert text.count(START) == text.count(END) == 1, 'Repository section markers must appear exactly once.'
     before, rest = text.split(START)
     _, after = rest.split(END)
-    readme.write_text(before + START + '\n' + '\n'.join(pieces) + '\n' + END + after)
+    readme.write_text(before + START + '\n' + '\n'.join(pieces) + '\n' + END + after, encoding='utf-8')
 
 
 if __name__ == '__main__':
