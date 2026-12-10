@@ -20,11 +20,11 @@
 <!-- REPOS:START -->
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/coutDG/SCRATCH-DL-MODELS"><img src="assets/repos/1432263180.svg" width="100%" alt="SCRATCH-DL-MODELS — open repository" /></a></td>
+<td width="50%"><a href="https://github.com/coutDG/DL-From-Scratch"><img src="assets/repos/1432263180.svg" width="100%" alt="DL-From-Scratch — open repository" /></a></td>
 <td width="50%"><a href="https://github.com/coutDG/Object-Detection-Projects"><img src="assets/repos/1483557239.svg" width="100%" alt="Object-Detection-Projects — open repository" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/coutDG/ML-models-from-scratch-"><img src="assets/repos/1395796914.svg" width="100%" alt="ML-models-from-scratch- — open repository" /></a></td>
+<td width="50%"><a href="https://github.com/coutDG/ML-From-Scratch"><img src="assets/repos/1395796914.svg" width="100%" alt="ML-From-Scratch — open repository" /></a></td>
 <td width="50%"><a href="https://github.com/coutDG/Trees-case-study-"><img src="assets/repos/1423472529.svg" width="100%" alt="Trees-case-study- — open repository" /></a></td>
 </tr>
 <tr>
