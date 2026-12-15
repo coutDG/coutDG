@@ -20,6 +20,10 @@
 <!-- REPOS:START -->
 <table>
 <tr>
+<td width="50%"><a href="https://github.com/coutDG/ChurnPredicition-1"><img src="assets/repos/1498268265.svg" width="100%" alt="ChurnPredicition-1 — open repository" /></a></td>
+<td width="50%"><a href="https://github.com/coutDG/Demand-Forecasting-Model"><img src="assets/repos/1497901151.svg" width="100%" alt="Demand-Forecasting-Model — open repository" /></a></td>
+</tr>
+<tr>
 <td width="50%"><a href="https://github.com/coutDG/delivery-intelligence"><img src="assets/repos/1496642347.svg" width="100%" alt="delivery-intelligence — open repository" /></a></td>
 <td width="50%"><a href="https://github.com/coutDG/Ad-Click-Prediction"><img src="assets/repos/1495502165.svg" width="100%" alt="Ad-Click-Prediction — open repository" /></a></td>
 </tr>
@@ -30,10 +34,6 @@
 <tr>
 <td width="50%"><a href="https://github.com/coutDG/Object-Detection-Projects"><img src="assets/repos/1483557239.svg" width="100%" alt="Object-Detection-Projects — open repository" /></a></td>
 <td width="50%"><a href="https://github.com/coutDG/ML-From-Scratch"><img src="assets/repos/1395796914.svg" width="100%" alt="ML-From-Scratch — open repository" /></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/coutDG/Trees-case-study-"><img src="assets/repos/1423472529.svg" width="100%" alt="Trees-case-study- — open repository" /></a></td>
-<td width="50%"><a href="https://github.com/coutDG/Data-Science-Projects"><img src="assets/repos/1387217431.svg" width="100%" alt="Data-Science-Projects — open repository" /></a></td>
 </tr>
 </table>
 <!-- REPOS:END -->
